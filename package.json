@@ -1,0 +1,16 @@
+{
+  "name": "ctg-live-detector-ts",
+  "version": "1.1.1",
+  "description": "Live detector for CTG (cargiotocography) by C-blings",
+  "license": "ISC",
+  "author": "Dmitry Schagin",
+  "type": "commonjs",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs --dts --out-dir dist"
+  },
+  "dependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3"
+  }
+}
