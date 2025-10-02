@@ -1,5 +1,11 @@
 import { FhrSegment, UterusSegment } from "../types";
 
+/**
+ * Returns a human-readable string for a given diagnosis segment.
+ *
+ * @param {FhrSegment|UterusSegment} seg - a diagnosis segment
+ * @returns {string} - a human-readable string for the diagnosis segment
+ */
 export function formatDiagnosis(seg: FhrSegment | UterusSegment) {
     const { type } = seg;
 
